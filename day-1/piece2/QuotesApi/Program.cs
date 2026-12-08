@@ -19,5 +19,6 @@ await using (var scope = app.Services.CreateAsyncScope())
 }
 
 app.MapQuoteEndpoints();
+app.MapCollectionEndpoints();
 
 app.Run();
